@@ -3,5 +3,6 @@
 Use Commanded to build your own Elixir applications following the CQRS/ES pattern.
 
 - [[Frequently asked question|FAQ]]
+- [[Getting help]]
 - [[External resources]]
 
