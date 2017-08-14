@@ -9,6 +9,12 @@ config :commanded,
   event_store_adapter: Commanded.EventStore.Adapters.InMemory
 ```
 
+Ensure Commanded is recompiled to include the configured adapter:
+
+```console
+$ MIX_ENV=test mix deps.compile --force commanded
+```
+
 ### Usage
 
 Then start the in-memory `GenServer` process in `test/test_helper.exs`:
