@@ -6,3 +6,6 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 - [[Getting help]]
 - [[External resources]]
 
+#### Further documentation
+
+- [[In-memory event store]]
