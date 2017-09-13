@@ -24,7 +24,7 @@ There is also an [[in-memory event store|In-memory event store]] for *test use o
 
 ### How do I build a read model?
 
-Use an [event handler](/slashdotdash/commanded#event-handlers) to project domain events into a read model store. You can use almost any storage adapter: relational database, NoSQL, full-text search index, filesystem. 
+Use an [event handler](https://github.com/slashdotdash/commanded/blob/master/guides/Events.md#event-handlers) to project domain events into a read model store. You can use almost any storage adapter: relational database, NoSQL, full-text search index, filesystem. 
 
 You can use [Commanded Ecto projections](https://github.com/slashdotdash/commanded-ecto-projections) to build a read model using one of the databases supported by Ecto (PostgreSQL, MySQL, et al).
 
