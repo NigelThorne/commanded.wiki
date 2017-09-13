@@ -18,7 +18,7 @@ You can choose between:
   - An open-source, functional database with Complex Event Processing in JavaScript.
   - [commanded_extreme_adapter](https://github.com/slashdotdash/commanded-extreme-adapter)
 
-There is also an [[in-memory event store adapter|In-memory event store adapter]] for *test use only*.
+There is also an [[in-memory event store|In-memory event store]] for *test use only*.
 
 --- 
 
