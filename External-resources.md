@@ -1,6 +1,10 @@
 ### Books
 
-- [Versioning in an Event Sourced System](https://leanpub.com/esversioning) by Greg Young
+- [Versioning in an Event Sourced System](https://leanpub.com/esversioning) by Greg Young.
+
+### Presentations
+
+- [Event Sourcing with Commanded](https://bitbucket.org/drozdyuk/bank-commanded-presentation-sep-25-2017]) by Andriy Drozdyuk.
 
 ### Links
 
