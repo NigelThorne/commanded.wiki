@@ -1,3 +1,7 @@
+### Aggregate
+
+Defines a consistency boundary for transactions and concurrency. Aggregates should also be viewed from the perspective of being a "conceptual whole". They are used to enforce invariants in a domain model and to guard against business rule violations.
+
 ### Command
 
 Used to instruct an application to do something and named in the imperative: register account, transfer funds, mark fraudulent activity. A command is dispatched to its corresponding handler using a [router](#router).
@@ -9,6 +13,10 @@ Indicate something of importance has occurred within a domain model. They are na
 ### Event handler
 
 Receives every event persisted to the event store. The event store remembers the handler's last seen event to support restarts. The handler must acknowledge receipt of each processed event. 
+
+### Event sourcing
+
+Application state changes are modelled as a stream of domain events. An [aggregate’s](#aggregate) current state is built by replaying its domain events: `f(state, event) => state`
 
 ### Process manager
 
