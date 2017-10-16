@@ -1,6 +1,6 @@
 ### Command
 
-Used to instruct an application to do something and named in the imperative: register account, transfer funds, mark fraudulent activity. Commands only have one receiver: the code that does the work the command wants done. A command is dispatched to its corresponding handler using a [router](#router).
+Used to instruct an application to do something and named in the imperative: register account, transfer funds, mark fraudulent activity. A command is dispatched to its corresponding handler using a [router](#router).
 
 ### Event handler
 
