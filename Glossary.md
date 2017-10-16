@@ -8,4 +8,4 @@ Read model built to support a specific query, often using denormalised data.
 
 #### Projector
 
-An event handler that populates a read model projection from data contained within the events it is interested in.
+An [event handler](#event-handler) that populates a read model projection from data contained within the events it is interested in.
