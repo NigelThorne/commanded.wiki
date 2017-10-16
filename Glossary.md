@@ -2,6 +2,10 @@
 
 Receives every event persisted to the event store. The event store remembers the handler's last seen event to support restarts. The handler must acknowledge receipt of each processed event. 
 
+### Process manager
+
+Coordinates one or more aggregates: receives events and dispatches commands. May also track state necessary to route commands to the appropriate aggregate.
+
 ### Projection
 
 Read model built to support a specific query, often using denormalised data.
