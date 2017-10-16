@@ -8,7 +8,7 @@ Coordinates one or more aggregates: receives events and dispatches commands. May
 
 ### Projection
 
-Read model built to support a specific query, often using denormalised data.
+Read model built to support a specific query, often using denormalised data. Projections are cheap and easy to build and rebuild.
 
 #### Projector
 
