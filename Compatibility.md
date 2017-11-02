@@ -1,3 +1,6 @@
+Matrix of Commanded and its related projects that are compatible. 
+
+Please ensure you install a supported version of the related project based upon your chosen version of Commanded. 
 
 | Commanded | EventStore adapter | Extreme adapter | Audit middleware | Ecto projections |
 | --------- | ------------------ | --------------- | ---------------- | ---------------- |
