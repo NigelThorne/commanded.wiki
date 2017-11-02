@@ -1,0 +1,4 @@
+
+| Commanded | EventStore adapter | Extreme adapter | Audit middleware | Ecto projections |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| 0.14.0 | 0.2.0 | 0.3.0 | 0.1.3 | 0.6.0 |
