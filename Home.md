@@ -10,3 +10,15 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 #### Further documentation
 
 - [[In-memory event store]]
+
+### Related projects
+
+- [EventStore adapter for Commanded](https://github.com/commanded/commanded-eventstore-adapter)
+
+- [Extreme event store adapter for Commanded](https://github.com/commanded/commanded-extreme-adapter)
+
+- [Commanded audit middleware](https://github.com/commanded/commanded-audit-middleware)
+
+- [Commanded Ecto projections](https://github.com/commanded/commanded-ecto-projections)
+
+- [Commanded Swarm registry](https://github.com/commanded/commanded-swarm-registry)
