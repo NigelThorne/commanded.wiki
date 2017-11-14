@@ -25,7 +25,7 @@ There is also an [[in-memory event store|In-memory event store]] for *test use o
 
 ### What versions of the supporting libraries can I use with Commanded?
 
-Please refer to the [Compatibility matrix|Compatibility] for supported versions of Commanded and its related libraries.
+Please refer to the [[Compatibility matrix|Compatibility]] for supported versions of Commanded and its related libraries.
 
 ---
 
