@@ -1,6 +1,7 @@
 ## Frequently asked questions
 
-- [What event store can I use with Commanded?](#what-event-store-can-i-use-with-commanded)
+- [What event store can I use with Commanded?](#what-versions-of-the-supporting-libraries-can-i-use-with-commanded)
+- [What versions of the supporting libraries can I use with Commanded?]
 - [How do I build a read model?](#how-do-i-build-a-read-model)
 - [How do I deal with eventually consistent read models?](#how-do-i-deal-with-eventually-consistent-read-models)
 - [How do I handle read model projections that crash?](#how-do-i-handle-read-model-projections-that-crash)
@@ -21,6 +22,12 @@ You can choose between:
 There is also an [[in-memory event store|In-memory event store]] for *test use only*.
 
 --- 
+
+### What versions of the supporting libraries can I use with Commanded?
+
+Please refer to the [Compatibility matrix|Compatibility] for supported versions of Commanded and its related libraries.
+
+---
 
 ### How do I build a read model?
 
