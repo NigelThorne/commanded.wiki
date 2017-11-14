@@ -1,6 +1,6 @@
 Compatibility of Commanded releases with its related libraries.
 
-Please ensure you install a supported version of the related project based upon your chosen version of Commanded. 
+Please ensure you install a supported version of the related library based upon your chosen version of Commanded. 
 
 | Commanded | EventStore adapter | Extreme adapter | Audit middleware | Ecto projections |
 | --------- | ------------------ | --------------- | ---------------- | ---------------- |
