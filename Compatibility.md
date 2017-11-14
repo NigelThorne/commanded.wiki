@@ -1,4 +1,4 @@
-Matrix of Commanded and its related projects that are compatible. 
+Compatibility of Commanded releases with its related libraries.
 
 Please ensure you install a supported version of the related project based upon your chosen version of Commanded. 
 
