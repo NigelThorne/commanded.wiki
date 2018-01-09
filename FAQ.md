@@ -54,4 +54,4 @@ There's a pending feature request to add event handler error handling ([#110](ht
 
 ### How do I reduce aggregate memory usage?
 
-By default aggregate processes will run indefinitely once started. You can provide a timeout value to shutdown inactive processes using the [aggregate lifespan](/blob/master/guides/Commands.md#aggregate-lifespan) feature. This will reduce memory consumed by unused aggregates, however the next commanded sent to the aggregate will require its state to be rehydrated by reading its domain events from the event store.
+By default aggregate processes will run indefinitely once started. You can provide a timeout value to shutdown inactive processes using the [aggregate lifespan](https://github.com/commanded/commanded/blob/master/guides/Commands.md#aggregate-lifespan) feature. This will reduce memory consumed by unused aggregates, however the next commanded sent to the aggregate will require its state to be rehydrated by reading its domain events from the event store.
