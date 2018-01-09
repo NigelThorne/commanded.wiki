@@ -1,0 +1,7 @@
+- [Segment Challenge](https://segmentchallenge.com/) by [Ben Smith](https://github.com/slashdotdash/)
+
+  Case Study: [Building a CQRS/ES web application in Elixir using Phoenix](https://10consulting.com/2017/01/04/building-a-cqrs-web-application-in-elixir-using-phoenix/)
+
+- [Release Ping](https://releaseping.com/) by [Leif Gensert](https://github.com/leifg)
+
+  Blog post: [My first event sourced application](http://blog.leif.io/my-first-event-sourced-application/)
