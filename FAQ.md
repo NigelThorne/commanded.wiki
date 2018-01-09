@@ -5,6 +5,7 @@
 - [How do I build a read model?](#how-do-i-build-a-read-model)
 - [How do I deal with eventually consistent read models?](#how-do-i-deal-with-eventually-consistent-read-models)
 - [How do I handle read model projections that crash?](#how-do-i-handle-read-model-projections-that-crash)
+- [How do I reduce aggregate memory usage?](#how-do-i-reduce-aggregate-memory-usage)
 --- 
 
 ### What event store can I use with Commanded?
@@ -50,3 +51,7 @@ Make your projections liberal in what they accept, conservative in what they do.
 You can also configure the restart strategy of each individual projector, so that instead of restarting it is stopped on error (e.g. `:temporary` restart strategy). You must have a way of being notified of exceptions and errors so that you can manually step in and fix the issue, then restart the projector. This ensures your app continues working, but without the errored projector.
 
 There's a pending feature request to add event handler error handling ([#110](https://github.com/commanded/commanded/issues/110)). This would provide an `error/3` callback allowing you to handle individual errors within the event handler, or skip the problematic event.
+
+### How do I reduce aggregate memory usage?
+
+By default aggregate processes will run indefinitely once started. You can provide a timeout value to shutdown inactive processes using the [aggregate lifespan](/blob/master/guides/Commands.md#aggregate-lifespan) feature. This will reduce memory consumed by unused aggregates, however the next commanded sent to the aggregate will require its state to be rehydrated by reading its domain events from the event store.
