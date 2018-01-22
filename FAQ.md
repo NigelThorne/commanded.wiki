@@ -28,7 +28,9 @@ There is also an [[in-memory event store|In-memory event store]] for *test use o
 
 ### Can I use Apache Kafka with Commanded?
 
-No, and it's probably [not a good idea to use Kafka as an event store](https://medium.com/serialized-io/apache-kafka-is-not-for-event-sourcing-81735c3cf5c). Kafka is ideal for event streaming, but not persisting domain events. It might be a good complement to your event store as a way of transporting events to downstream query services, read models, or other services.
+No, and it's probably [not a good idea to use Kafka as an event store](https://medium.com/serialized-io/apache-kafka-is-not-for-event-sourcing-81735c3cf5c). 
+
+Kafka is ideal for event streaming, but not persisting domain events. It might be a good complement to your event store as a way of transporting events to downstream query services, read models, or other services.
 
 --- 
 
