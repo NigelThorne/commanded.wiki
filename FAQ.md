@@ -7,6 +7,7 @@
 - [How do I deal with eventually consistent read models?](#how-do-i-deal-with-eventually-consistent-read-models)
 - [How do I handle read model projections that crash?](#how-do-i-handle-read-model-projections-that-crash)
 - [How do I reduce aggregate memory usage?](#how-do-i-reduce-aggregate-memory-usage)
+- [How do I model my aggregates, entities, and aggregate roots?](#how-do-i-model-my-aggregates-entities-and-aggregate-roots)
 
 --- 
 
@@ -67,3 +68,9 @@ There's a pending feature request to add event handler error handling ([#110](ht
 ### How do I reduce aggregate memory usage?
 
 By default aggregate processes will run indefinitely once started. You can provide a timeout value to shutdown inactive processes using the [aggregate lifespan](https://github.com/commanded/commanded/blob/master/guides/Commands.md#aggregate-lifespan) feature. This will reduce memory consumed by unused aggregates, however the next commanded sent to the aggregate will require its state to be rehydrated by reading its domain events from the event store.
+
+--- 
+
+### How do I model my aggregates, entities, and aggregate roots?
+
+This is perhaps the hardest part of effectively applying CQRS/ES to your application. I would recommend reading the material referenced in [[Domain modelling]].
