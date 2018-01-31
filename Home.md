@@ -9,11 +9,12 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 - [[Compatibility matrix|Compatibility]]
 - [[Built with Commanded]]
 - [[Domain modelling]]
+- [[Testing your application]]
+  - [[In-memory event store]]
+
+#### Further reading
+
 - [CQRS/ES best practices and guidance](https://github.com/slashdotdash/cqrs-best-practices)
-
-#### Further documentation
-
-- [[In-memory event store]]
 
 ### Related projects
 
