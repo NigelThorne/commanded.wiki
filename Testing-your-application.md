@@ -1,6 +1,6 @@
 You can use the [[in-memory event store]] to test your application.
 
-1. Configure the in-memory adapter in your environment config file, `config/test.exs`:
+1. Configure the in-memory adapter in the test environment config file `config/test.exs`:
 
     ```elixir
     config :commanded,
