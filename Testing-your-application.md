@@ -7,7 +7,7 @@ You can use the [[in-memory event store]] to test your application.
       event_store_adapter: Commanded.EventStore.Adapters.InMemory
     ```
 
-2. Start your application and the in-memory event store in `test/test_helper.exs`:
+2. Start the in-memory event store, then start your application in `test/test_helper.exs`:
 
     ```elixir
     {:ok, _pid} = Commanded.EventStore.Adapters.InMemory.start_link()
