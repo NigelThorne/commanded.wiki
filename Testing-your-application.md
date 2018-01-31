@@ -19,3 +19,5 @@ You can use the [[in-memory event store]] to test your application.
     ```console
     mix test --no-start
     ```
+
+You can also use an [ExUnit `CaseTemplate` to have the in-memory event store restarted between each test run](https://github.com/commanded/commanded/wiki/In-memory-event-store#exunit-case-template).
