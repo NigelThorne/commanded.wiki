@@ -56,7 +56,7 @@ end
 
 #### Given *events* / When *command* / Then *assert* tests
 
-In your test you can append events to the aggregate's event stream to setup its *given* state. Use `Commanded.EventStore.append_to_stream/3` to append events directly to the event store you've configured to use with Commanded. This allows you to configure a different event store for each environment. 
+In your test you can append events to the aggregate's event stream to setup its *given* state. Use `Commanded.EventStore.append_to_stream/3` to append events directly to the event store you've configured to use with Commanded. This allows you to configure a different event store for each environment (e.g. in-memory event store for test env). 
 
 You need to map your app's domain events to `Commanded.EventStore.EventData` structs as follows:
 
