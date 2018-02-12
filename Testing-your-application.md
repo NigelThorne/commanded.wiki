@@ -51,3 +51,33 @@ defmodule ExampleEventHandler do
     consistency: Application.get_env(:my_app, :consistency, :eventual)
 end
 ```
+
+--- 
+
+#### Given <events> / when <command> / then <assert> tests
+
+In your test you can append events to the aggregate's event stream to setup its *given* state. Use `Commanded.EventStore.append_to_stream/3` to append events directly to the event store you've configured to use with Commanded. This allows you to configure a different event store for each environment. 
+
+You need to map your app's domain events to `Commanded.EventStore.EventData` structs as follows:
+
+```elixir
+causation_id = UUID.uuid4()
+correlation_id = UUID.uuid4()
+
+event_data =
+  Enum.map(events, fn -> event
+    %Commanded.EventStore.EventData{
+      causation_id: causation_id,
+      correlation_id: correlation_id,
+      event_type: Commanded.EventStore.TypeProvider.to_string(event),
+      data: event,
+      metadata: %{},
+    }
+  )
+
+{:ok, _} = Commanded.EventStore.append_to_stream(stream_uuid, expected_version, event_data)
+```
+
+The `stream_uuid` will be your aggregate's identity and `expected_version` is the aggregate version (count of events already appended to its stream, use `0` when creating a new aggregate).
+
+Once you've appended the events, you can dispatch the command via your router. The aggregate process will be started, it'll fetch its events, including those you just appended, and then handle the command.
