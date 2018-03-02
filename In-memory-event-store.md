@@ -45,6 +45,8 @@ end
 
 Note that your own application must be started and stopped after/before the event store. Replace `:my_app` in the above ExUnit case template with the name of your own application.
 
+Use the `InMemoryEventStoreCase` module within any test files that need to use the event store.
+
 ```elixir
 defmodule ExampleTest do
   use InMemoryEventStoreCase
