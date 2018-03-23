@@ -8,6 +8,7 @@
 - [How do I handle read model projections that crash?](#how-do-i-handle-read-model-projections-that-crash)
 - [How do I reduce aggregate memory usage?](#how-do-i-reduce-aggregate-memory-usage)
 - [How do I model my aggregates, entities, and aggregate roots?](#how-do-i-model-my-aggregates-entities-and-aggregate-roots)
+- [How do I handle concurrent commands?](#how-do-i-handle-concurrent-commands)
 
 --- 
 
@@ -74,3 +75,15 @@ By default aggregate processes will run indefinitely once started. You can provi
 ### How do I model my aggregates, entities, and aggregate roots?
 
 This is perhaps the hardest part of effectively applying CQRS/ES to your application. I would recommend reading the material referenced in [[Domain modelling]].
+
+--- 
+
+### How do I handle concurrent commands?
+
+Aggregate instances are standard `GenServer` processes so concurrent commands sent to the same instance will be handled serially. Elixir’s process model simplifies command handling by serialising requests via the process mailbox. Commands sent to different aggregates or instances are processed concurrently.
+
+When two commands are sent to the same aggregate instance at the same time the first command received will be immediately processed. The second command will be enqueued into the process mailbox and handled once the first has completed. The aggregate’s state held by the `GenServer` process is updated after each successfully persisted domain event. This ensures that subsequent commands always execute against the latest aggregate state.
+
+Handling concurrent commands is no different from handling commands sent one after another serially. Your aggregate determines whether a command can be handled or not, how you do so will depend upon your particular business case and what invariants need to be enforced.
+
+Running Commanded on multiple nodes that aren't connected to form a cluster affects the above processing as you may have multiple aggregate instance processes running on different nodes. This is where the event store’s stream version checking (optimistic concurrency) will ensure that concurrent event writes don't conflict. One write will succeed, the other will fail. On the failure node, the _missing_ events are read from the event store, the aggregate state is updated, and the failed command is retried. This is all handled for you automatically by Commanded.
