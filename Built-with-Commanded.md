@@ -10,6 +10,12 @@
 
 --- 
 
-- [Bank](https://github.com/bamorim/commanded-bank) by [Bernardo Dornellas Cysneiros Gomes de Amorim](https://github.com/bamorim)
+- [Bank](https://github.com/bamorim/commanded-bank) by [Bernardo Amorim](https://github.com/bamorim)
 
   Sample Application for Elixir Brasil Talk.
+
+--- 
+
+- [Coins](https://github.com/bamorim/ex-cbsf2018) by [Bernardo Amorim](https://github.com/bamorim) 
+
+  An example app using CQRS and Event Sourcing built with Commanded for a [talk at CodeBEAM SF 2018](https://www.youtube.com/watch?v=S3f6sAXa3-c).
