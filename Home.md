@@ -1,1 +1,31 @@
-Welcome to the commanded wiki!
+# Commanded 
+
+Use Commanded to build your own Elixir applications following the CQRS/ES pattern.
+
+- [[Frequently asked questions|FAQ]]
+- [[Glossary]]
+- [[Getting help]]
+- [[External resources]]
+- [[Compatibility matrix|Compatibility]]
+- [[Built with Commanded]]
+- [[Domain modelling]]
+- [[Testing your application]]
+  - [[In-memory event store]]
+
+#### Further reading
+
+- [CQRS/ES best practices and guidance](https://github.com/slashdotdash/cqrs-best-practices)
+
+### Related projects
+
+- [EventStore adapter for Commanded](https://github.com/commanded/commanded-eventstore-adapter)
+
+- [Extreme event store adapter for Commanded](https://github.com/commanded/commanded-extreme-adapter)
+
+- [Commanded audit middleware](https://github.com/commanded/commanded-audit-middleware)
+
+- [Commanded Ecto projections](https://github.com/commanded/commanded-ecto-projections)
+
+- [Commanded Swarm registry](https://github.com/commanded/commanded-swarm-registry)
+
+- [Commanded scheduler](https://github.com/commanded/commanded-scheduler)
